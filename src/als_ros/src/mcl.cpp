@@ -39,7 +39,7 @@ int main(int argc, char **argv) {
         mcl.estimatePose();
         mcl.resampleParticles();
         mcl.publishROSMessages();
-        mcl.broadcastTF();
+        // mcl.broadcastTF();
         // mcl.plotLikelihoodMap();
         mcl.setCanUpdateScan(true);
         mcl.printResult();
